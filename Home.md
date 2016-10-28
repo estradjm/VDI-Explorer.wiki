@@ -14,4 +14,4 @@ VDI Explorer was a code developed to meet the project requirements for the gradu
 
 # What lies ahead for VDI Explorer?
 ***
-Asides from general clean-up and refactoring, the first pass of the code is complete and free to use. Developers are currently working on extending this tool to be more generalized to handle different operating systems such as EXT4 and NTFS, as well as handling different parsing of containers/headers to make this forensics tool more versatile for users. 
+Asides from general clean-up and refactoring, the first release of the code is complete and free to use. Developers are currently working on extending this tool to be more generalized to handle different operating systems such as EXT4 and NTFS, as well as handling different parsing of containers/headers to make this forensics tool more versatile for users. I am also working on cleaning up the code, fixing a few minor bugs, and adding some features.
